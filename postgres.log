@@ -1,0 +1,4 @@
+2026-12-22 11:10:54.077 IST [15396] LOG:  starting PostgreSQL 17.9 on x86_64-windows, compiled by msvc-19.44.35225, 64-bit
+2026-12-22 11:10:54.079 IST [15396] LOG:  listening on IPv4 address "127.0.0.1", port 55439
+2026-12-22 11:10:54.273 IST [16040] LOG:  database system was shut down at 2026-12-22 11:10:51 IST
+2026-12-22 11:10:54.364 IST [15396] LOG:  database system is ready to accept connections
